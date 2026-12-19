@@ -28,6 +28,10 @@ const WA_NUMBER = '201000000000';   // placeholder: the clinic's WhatsApp, digit
 const OPEN_HOUR = 11, CLOSE_HOUR = 21, DAYS_AHEAD = 21;   // bookable hours (24h) and days shown
 ```
 
+## Preview mode
+
+The page currently has `<meta name="robots" content="noindex, nofollow">` so the pitch preview stays out of search results. Delete that line (and its comment) when the site goes live on the clinic's own domain.
+
 ## Hosting
 
 It is a static site: upload the folder as it is to any static host, or turn on GitHub Pages for this repository (Settings → Pages → Deploy from branch → `main` / root).
